@@ -625,6 +625,9 @@ obj-$(CONFIG_RTL8852AU) := $(MODULE_NAME).o
 obj-$(CPTCFG_RTL8852AE) := $(MODULE_NAME).o
 $(MODULE_NAME)-y = $(OBJS)
 
+# export to 6.15+ buildsystem variables
+ccflags-y += $(EXTRA_CFLAGS)
+
 else
 
 export CONFIG_RTL8852AU = m
